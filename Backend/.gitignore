@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+.env
+# If your model files are >100MB, GitHub will block them without Git LFS
+# For now, let's keep them, but ignore the venv!
